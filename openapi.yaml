@@ -1,0 +1,26 @@
+openapi: 3.0.0
+info:
+  title: Akademi Absensi API
+  version: "0.1.0"
+paths:
+  /auth/login:
+    post:
+      summary: Login with username (nim) and password
+  /students:
+    get:
+      summary: List students
+  /attendance/sessions:
+    post:
+      summary: Create attendance session (admin)
+  /attendance/scan:
+    post:
+      summary: Student scan QR and record attendance
+components:
+  schemas:
+    Student:
+      type: object
+      properties:
+        nim:
+          type: string
+        name:
+          type: string
